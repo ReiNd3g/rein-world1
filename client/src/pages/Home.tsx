@@ -185,10 +185,10 @@ export default function Home() {
         <div className="gate-door gate-door-left" />
         <div className="gate-door gate-door-right" />
         <div className="gate-content">
-          <div className="gate-topline"><span>REIN SCHLIEFFEN / 01</span><span>PORTFOLIO ENTRY · 2026</span></div>
+          <div className="gate-topline"><span>REIN / 01</span><span>PORTFOLIO ENTRY · 2026</span></div>
           <div className="gate-center">
             <div className="portrait-frame" aria-label="Portrait of Rein Schlieffen"><img className="portrait-image" src="/assets/rein-schlieffen-portrait.png" alt="Portrait of Rein Schlieffen" /><span className="portrait-index">IDENTITY / 001</span></div>
-            <div className="gate-copy"><p className="eyebrow">REIN SCHLIEFFEN · 22 · BUILDER IN PROGRESS</p><h1>WELCOME<br /><em>INSIDE.</em></h1><p className="gate-intro">I’m Rein — a student and local freelancer building my way into technology through real work, stubborn curiosity, and one imperfect prototype at a time.</p><button className="enter-button" onClick={enterPortfolio} onMouseEnter={() => setCursorLabel("ENTER")} onMouseLeave={() => setCursorLabel("")}> ENTER THE PORTFOLIO <ArrowUpRight size={16} /></button>
+            <div className="gate-copy"><p className="eyebrow">REIN · 22 · BUILDER IN PROGRESS</p><h1>WELCOME<br /><em>INSIDE.</em></h1><p className="gate-intro">Welcome! I'm Min Bhone Thant aka Rein — a student and local freelancer building my way into technology through real work, stubborn curiosity, and one imperfect prototype at a time.</p><button className="enter-button" onClick={enterPortfolio} onMouseEnter={() => setCursorLabel("ENTER")} onMouseLeave={() => setCursorLabel("")}> ENTER THE PORTFOLIO <ArrowUpRight size={16} /></button>
             </div>
           </div>
           <div className="gate-bottomline"><span>SOFTWARE · AI · DATA · SECURITY</span><span>THE DOOR OPENS ON YOUR CURIOSITY</span></div>
@@ -199,7 +199,7 @@ export default function Home() {
       <header className="topbar">
         <button className="brand-lockup" onClick={() => scrollToId("index")} aria-label="Back to top">
           <img src="/assets/curiositymark.png" alt="" />
-          <span>REIN SCHLIEFFEN / 01</span>
+          <span>MBT (REIN) / 01</span>
         </button>
         <div className="topbar-meta">IT ENTHUSIAST · BUILDER · 2026</div>
         <button className="menu-trigger" onClick={() => scrollToId("contact")} onMouseEnter={() => setCursorLabel("OPEN")} onMouseLeave={() => setCursorLabel("")}>LET'S TALK <ArrowUpRight size={14} /></button>
@@ -220,10 +220,10 @@ export default function Home() {
         <section id="index" className="hero section-anchor">
           <div className="hero-art" aria-hidden="false"><CosmicField /></div>
           <div className="hero-copy">
-            <p className="eyebrow reveal reveal-1">REIN SCHLIEFFEN · 22 · STUDENT · FREELANCER</p>
+            <p className="eyebrow reveal reveal-1">REIN · 22 · STUDENT · FREELANCER</p>
             <h1 className="hero-title reveal reveal-2">BUILDING<br /><em>MY WAY</em><br />INTO TECHNOLOGY<span className="title-period">.</span></h1>
             <div className="hero-bottom reveal reveal-3">
-              <p className="hero-intro">I’m Rein Schlieffen — a 22-year-old student and local freelancer building small systems, experimenting with emerging technologies, and turning working projects into a path toward university.</p>
+              <p className="hero-intro">Welcome! I’m Min Bhone Thant aka Rein — a 22-year-old student and local freelancer building small systems, experimenting with emerging technologies, and turning working projects into a path toward university.</p>
               <div className="hero-actions"><button className="text-button" onClick={() => scrollToId("work")} onMouseEnter={() => setCursorLabel("VIEW")} onMouseLeave={() => setCursorLabel("")}>EXPLORE MY WORK <ArrowDownRight size={16} /></button><button className="text-button muted" onClick={() => scrollToId("journey")}>MY JOURNEY <ArrowDownRight size={16} /></button></div>
             </div>
           </div>
@@ -234,7 +234,7 @@ export default function Home() {
         <section id="about" className="about section-anchor paper-section">
           <div className="section-marker"><span>01</span><span>INTRODUCTION</span></div>
           <div className="about-grid">
-            <div><p className="eyebrow">REIN SCHLIEFFEN / 22</p><h2>NOT AN<br /><em>EXPERT.</em><br />YET.</h2></div>
+            <div><p className="eyebrow">REIN / 22</p><h2>NOT AN<br /><em>EXPERT.</em><br />YET.</h2></div>
             <div className="about-copy"><p className="lead">I’m a student, a freelancer in my local community, and a builder trying to earn a place at university through the work I make. This portfolio documents the projects, experiments, and questions I’m using to turn ambition into evidence.</p><div className="principles">{[["01", "CURIOSITY", "I learn by asking questions and building experiments."], ["02", "BUILD", "I turn ideas into working prototypes instead of leaving them as concepts."], ["03", "ITERATE", "I treat mistakes as part of the engineering process."]].map(([num, title, text]) => <div className="principle" key={num}><span className="mono">{num}</span><div><h3>{title}</h3><p>{text}</p></div><ArrowUpRight size={16} /></div>)}</div></div>
           </div>
         </section>
@@ -245,7 +245,7 @@ export default function Home() {
           <div className="project-list">{projects.map((project) => <article className="project-row" key={project.number} onClick={() => setSelectedProject(project)} onMouseEnter={() => setCursorLabel("OPEN")} onMouseLeave={() => setCursorLabel("")} tabIndex={0} onKeyDown={(event) => event.key === "Enter" && setSelectedProject(project)}><div className="project-serial">{project.number}</div><div className="project-visual"><img src={project.image} alt="" /><span className="specimen-stamp">SPECIMEN / {project.number} · {project.year}</span><span className="open-stamp">OPEN CASE STUDY <ArrowUpRight size={14} /></span></div><div className="project-info"><div className="project-topline"><span>{project.year}</span><span>{project.status}</span></div><h3>{project.title}</h3><p>{project.description}</p><div className="project-tech">{project.tech}</div></div><ArrowUpRight className="project-arrow" size={22} /></article>)}</div>
         </section>
 
-        <section id="journey" className="journey section-anchor dark-section"><div className="journey-identity"><span className="mono">REIN SCHLIEFFEN / 22</span><span className="mono">STUDENT · FREELANCER · IT ENTHUSIAST</span></div>
+        <section id="journey" className="journey section-anchor dark-section"><div className="journey-identity"><span className="mono">MBT (REIN) / 22</span><span className="mono">STUDENT · FREELANCER · IT ENTHUSIAST</span></div>
           <div className="section-marker"><span>03</span><span>LEARNING JOURNEY</span></div>
           <div className="journey-grid"><div><p className="eyebrow">PROGRESS, NOT PERFORMANCE</p><h2>MY LEARNING<br /><em>JOURNEY</em></h2></div><div className="timeline">{[["2026", "PYTHON", "First serious programming experiments."], ["", "WEB DEVELOPMENT", "Built interactive websites and applications."], ["", "DATABASES", "Learned SQL and structured data."], ["", "AI", "Started experimenting with APIs, RAG, and AI-assisted applications."], ["", "CYBERSECURITY", "Started exploring networking and defensive security."], ["NEXT", "COMPUTER SCIENCE / IT", "Undergraduate study, deeper systems thinking, and a bigger set of questions."]].map(([time, title, text], index) => <div className="timeline-item" key={title}><div className="timeline-dot" /><div className="timeline-time">{time || "↳"}</div><div><h3>{title}</h3><p>{text}</p></div><span className="timeline-number">0{index + 1}</span></div>)}</div></div>
         </section>
@@ -266,7 +266,7 @@ export default function Home() {
         <section className="creative-bridge" aria-labelledby="creative-bridge-title"><div className="bridge-orbit bridge-orbit-one" /><div className="bridge-orbit bridge-orbit-two" /><div className="bridge-core"><span>02</span></div><div className="bridge-copy"><p className="eyebrow">THE OTHER SIDE OF THE SYSTEM</p><h2 id="creative-bridge-title">ENTER THE<br /><em>CREATIVE UNIVERSE.</em></h2><p>Technology is one way I build. Creativity is the other — a digital playground for design, fashion, AI, music, video, and the experiments that begin with “what if?”</p><a className="bridge-link" href="https://rein-world2.netlify.app/" target="_blank" rel="noreferrer" onMouseEnter={() => setCursorLabel("ENTER")} onMouseLeave={() => setCursorLabel("")}>ENTER REIN’S CREATIVE WORLD <ArrowUpRight size={16} /></a></div><div className="bridge-meta"><span>WORLD 01 / TECHNOLOGY</span><span>WORLD 02 / CREATIVITY</span></div></section>
       </main>
 
-      <footer><span>REIN SCHLIEFFEN / 01</span><span>IT ENTHUSIAST · BUILDER · LIFELONG LEARNER</span><span>BUILT WITH CURIOSITY + CODE · © 2026</span></footer>
+      <footer><span>Min Bhone Thant (REIN) / 01</span><span>IT ENTHUSIAST · BUILDER · LIFELONG LEARNER</span><span>BUILT WITH CURIOSITY + CODE · © 2026</span></footer>
 
       {selectedProject && <div className="case-overlay" role="dialog" aria-modal="true" aria-label={`${selectedProject.title} case study`}><div className="case-panel"><button className="case-close" onClick={() => setSelectedProject(null)} aria-label="Close case study"><X size={22} /></button><div className="case-header"><span className="mono">{selectedProject.number} / CASE STUDY</span><h2>{selectedProject.title}</h2><p>{selectedProject.description}</p><div className="case-meta"><span>{selectedProject.tech}</span><span>{selectedProject.status}</span><span>{selectedProject.year}</span></div></div><img className="case-image" src={selectedProject.image} alt="" /><div className="case-story">{selectedProject.fields.map((field, index) => <div key={field}><span className="mono">{field}</span><p>{selectedProject.story[index]}</p></div>)}</div><button className="case-next" onClick={() => { const next = projects[(projects.findIndex((item) => item.number === selectedProject.number) + 1) % projects.length]; setSelectedProject(next); }}>NEXT EXPERIMENT <ArrowUpRight size={16} /></button></div></div>}
     </div>
